@@ -9,7 +9,7 @@ window.SDA_DATA = {
     "headline": "Architecture shaped for city skylines, site potential, and lasting value.",
     "bio": [
       "S D Architects (Sumit Dhake Architects) is an architectural practice in Pune and Nashik, established in 2020. Before founding the studio, both partners practiced at A B Architects in Pune, gaining over a decade of combined experience across urban residential developments, commercial workspaces, private residences, and interiors.",
-      "Working primarily with residential and commercial developers, the studio's portfolio encompasses 100L+ Sq.Ft. of high-rise towers, mixed-use high-street podiums, and Grade-A IT parks conceptualized across Pune, Nashik, and wider Maharashtra. For developer clients, we handle plot feasibility under Unified DCPR norms, FSI and parking planning, facade design, and GFC coordination so each scheme builds cleanly and stands out in its market. Alongside our urban development work, we bring the same architectural rigor to private bungalows, coastal retreats, and weekend estates across diverse landscapes, grounded in natural stone, brick, timber, and daylight."
+      "Across 100L+ Sq.Ft. of high-rise towers, commercial campuses, mixed-use developments, private homes, and interiors, every commission starts with the same goal: getting the highest possible value and design quality out of the plot. Backed by ground-level feasibility, market study, and efficient planning, we take each project from initial concept and facade character through coordinated working drawings so it builds cleanly and stands apart. Rather than repeating a fixed style, every project is shaped around its own site, climate, and brief."
     ],
     "founders": [
       {
@@ -30,8 +30,8 @@ window.SDA_DATA = {
     "pillars": [
       {
         "num": "01",
-        "title": "Feasibility & FSI Rigor",
-        "desc": "Maximizing site potential, circulation, and statutory clarity within Unified DCPR frameworks from day one."
+        "title": "Feasibility & Site Strategy",
+        "desc": "Unlocking every plot's fullest architectural and commercial potential through smart planning, smooth circulation, and regulatory clarity."
       },
       {
         "num": "02",
