@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit Dhake Architects — Residential, Commercial, Bungalows &amp; Interiors</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+
+  <!-- 3-ZONE ARCHITECTURAL HEADER -->
+  <header id="site-header" class="site-header">
+    <a href="#top" class="header-wordmark">
+      <span class="wm-primary">Sumit Dhake</span>
+      <span class="wm-accent">Architects</span>
+    </a>
+
+    <a href="#top" class="header-monogram" aria-label="Sumit Dhake Architects Home">
+      <img class="brand-logo" src="assets/logo.png" alt="Sumit Dhake Architects" />
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#about">About Us</a>
+      <a href="#works">Projects</a>
+      <a href="#studio" class="nav-pill-btn">Contact</a>
+    </nav>
+  </header>
+
+  <!-- SECTION 1: CINEMATIC HERO -->
+  <section id="top" class="hero">
+    <div id="hero-slides" class="hero-slides"></div>
+    <div class="hero-scrim"></div>
+
+    <div class="container hero-content">
+      <div class="eyebrow eyebrow-light hero-kicker">Residential · Commercial · Bungalows · Interiors</div>
+      <h1 class="hero-title">Architecture of scale, craft, and enduring presence.</h1>
+
+      <div class="hero-bottom-bar">
+        <div class="hero-slide-controls">
+          <div class="hero-slide-nav" aria-label="Hero slide navigation">
+            <button type="button" id="hero-prev" class="hero-nav-btn" aria-label="Previous slide" title="Previous slide">&#8592;</button>
+            <div id="hero-dots" class="hero-dots"></div>
+            <button type="button" id="hero-next" class="hero-nav-btn" aria-label="Next slide" title="Next slide">&#8594;</button>
+          </div>
+          <div id="hero-slide-caption" class="hero-slide-caption"></div>
+        </div>
+        <a href="#about" class="hero-scroll-cue">Scroll to Explore ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: ABOUT US (WARM LIMESTONE) -->
+  <main class="section-stone">
+    <section id="about" class="about-section" style="border-bottom: none;">
+      <div class="container">
+        <div class="about-lead-header">
+          <div class="eyebrow">About Us · Our Practice</div>
+          <h2 id="about-heading" class="about-heading-centered"></h2>
+        </div>
+
+        <div class="about-intro-split">
+          <div id="about-bio" class="about-copy-col"></div>
+          <div id="metrics-row" class="metrics-vertical-stack"></div>
+        </div>
+
+        <div id="pillars-grid" class="pillars-grid" style="margin-bottom: 0; border-bottom: none; padding-bottom: 0;"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 2B: LEADERSHIP GALLERY STRIP (SEAMLESS BLACK PORTRAITS) -->
+  <section class="leadership-section">
+    <div class="container">
+      <div class="leadership-header">
+        <div class="eyebrow eyebrow-light">Leadership · Est. 2020</div>
+        <h3 class="leadership-title">The Principal Architects</h3>
+      </div>
+      <div id="founders-grid" class="founders-grid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: LAVISH DARK GALLERY CHAPTERS (NO BOXES, NO TEXT OVER BUILDINGS) -->
+  <section id="works" class="works-gallery-section">
+    <div class="container">
+      <div class="works-gallery-header">
+        <div>
+          <div class="eyebrow eyebrow-light">Practice &amp; Expertise</div>
+          <h2 class="works-gallery-title">Our Portfolio</h2>
+        </div>
+        <div class="works-gallery-note">Residential · Commercial · Bungalows · Interiors</div>
+      </div>
+
+      <div id="category-portals" class="chapters-stack"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: METHODOLOGY, STUDIO HOURS & MINIMALIST INQUIRY (MATTE LIMESTONE) -->
+  <section id="studio" class="studio-section section-stone">
+    <div class="container studio-band-inner">
+      <div class="studio-band-left">
+        <div class="eyebrow">Methodology &amp; Studio</div>
+        <h2 class="studio-band-heading">From site feasibility to built reality.</h2>
+        <div id="process-list" class="process-compact-list"></div>
+
+        <div class="studio-hours-ledger">
+          <div class="studio-hours-title">Studio Hours</div>
+          <div class="studio-hours-row">
+            <span>Monday – Saturday</span>
+            <span class="tabular">9:30 AM – 6:30 PM</span>
+          </div>
+          <div class="studio-hours-row">
+            <span>Sunday</span>
+            <span>By Appointment</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-inquiry-col">
+        <div class="eyebrow">New Commissions</div>
+        <h3 class="inquiry-heading">Project Inquiry</h3>
+
+        <form id="inquiry-form" class="inquiry-form" novalidate>
+          <div class="inquiry-row-2">
+            <label class="inq-field">
+              <span>Name *</span>
+              <input type="text" id="inq-name" name="name" placeholder="Your full name" required />
+            </label>
+            <label class="inq-field">
+              <span>Email *</span>
+              <input type="email" id="inq-email" name="email" placeholder="you@company.com" required />
+            </label>
+          </div>
+
+          <div class="inquiry-row-2">
+            <label class="inq-field">
+              <span>Phone (Optional)</span>
+              <input type="tel" id="inq-phone" name="phone" placeholder="+91 98000 00000" />
+            </label>
+            <label class="inq-field">
+              <span>Site Location</span>
+              <input type="text" id="inq-location" name="location" placeholder="e.g. Pune / Nashik / Alibaug" />
+            </label>
+          </div>
+
+          <label class="inq-field">
+            <span>Project Brief *</span>
+            <textarea id="inq-message" name="message" rows="3" placeholder="Tell us about your site, timeline, or architectural brief..." required></textarea>
+          </label>
+
+          <div class="inq-submit-row">
+            <button type="submit" class="inquiry-submit-btn">Send Inquiry →</button>
+          </div>
+          <div id="inq-status" class="inq-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: 3-COLUMN COLOPHON FOOTER -->
+  <footer class="studio-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="footer-firm">Sumit Dhake Architects</div>
+          <div class="footer-cad-stamp">ARCHITECTS · LANDSCAPE · INTERIOR DESIGNER</div>
+          <p class="footer-principals">Ar. Sumit Dhake &amp; Ar. Kheta Suthar · Principal Architects</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <div class="footer-nav-links">
+            <a href="#top">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#works">Projects</a>
+            <a href="#studio">Inquiry</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Connect</div>
+          <div id="footer-connect" class="footer-nav-links"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Studios: Pune &amp; Nashik · Projects Across Maharashtra</span>
+        <span>© 2026 Sumit Dhake Architects</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULL-SCREEN CASE STUDY READER -->
+  <div id="case-modal" class="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-title">
+    <div class="case-modal-bar">
+      <div id="case-counter" class="eyebrow">PROJECT 01 / 12</div>
+      <div class="case-nav-group">
+        <button type="button" id="case-prev" class="case-btn">← Prev</button>
+        <button type="button" id="case-next" class="case-btn">Next →</button>
+        <button type="button" id="case-close" class="case-btn">Close ✕</button>
+      </div>
+    </div>
+
+    <div id="case-body" class="container case-body"></div>
+  </div>
+
+  <!-- KINETIC ARCHITECTURAL VIEWFINDER CURSOR -->
+  <div id="sda-cursor" class="sda-cursor" aria-hidden="true">
+    <div class="cursor-ring">
+      <span class="cursor-corner c-tl"></span>
+      <span class="cursor-corner c-tr"></span>
+      <span class="cursor-corner c-bl"></span>
+      <span class="cursor-corner c-br"></span>
+    </div>
+    <div class="cursor-core"></div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

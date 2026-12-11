@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bungalows &amp; Houses — Sumit Dhake Architects</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="category" data-category="bungalow">
+
+  <header id="site-header" class="site-header scrolled">
+    <a href="index.html" class="header-wordmark">
+      <span class="wm-primary">Sumit Dhake</span>
+      <span class="wm-accent">Architects</span>
+    </a>
+
+    <a href="index.html" class="header-monogram" aria-label="Sumit Dhake Architects Home">
+      <img class="brand-logo" src="assets/logo.png" alt="Sumit Dhake Architects" />
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#works">Projects</a>
+      <a href="index.html#studio" class="nav-pill-btn">Contact</a>
+    </nav>
+  </header>
+
+  <section id="cat-hero" class="cat-hero"></section>
+  <section id="cat-switcher" class="cat-switcher-band"></section>
+
+  <main class="cat-gallery-canvas">
+    <section class="works-section">
+      <div class="container">
+        <div id="lookbook-feed" class="lookbook-feed"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="footer-firm">Sumit Dhake Architects</div>
+          <div class="footer-cad-stamp">ARCHITECTS · LANDSCAPE · INTERIOR DESIGNER</div>
+          <p class="footer-principals">Ar. Sumit Dhake &amp; Ar. Kheta Suthar · Principal Architects</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Categories</div>
+          <div class="footer-nav-links">
+            <a href="index.html">Home</a>
+            <a href="developments.html">Residential &amp; Commercial</a>
+            <a href="bungalows.html">Bungalows &amp; Houses</a>
+            <a href="interiors.html">Interiors</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Connect</div>
+          <div id="footer-connect" class="footer-nav-links"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Studios: Pune &amp; Nashik · Projects Across Maharashtra</span>
+        <span>© 2026 Sumit Dhake Architects</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="case-modal" class="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-title">
+    <div class="case-modal-bar">
+      <div id="case-counter" class="eyebrow">PROJECT 01 / 01</div>
+      <div class="case-nav-group">
+        <button type="button" id="case-prev" class="case-btn">← Prev</button>
+        <button type="button" id="case-next" class="case-btn">Next →</button>
+        <button type="button" id="case-close" class="case-btn">Close ✕</button>
+      </div>
+    </div>
+    <div id="case-body" class="container case-body"></div>
+  </div>
+
+  <div id="sda-cursor" class="sda-cursor" aria-hidden="true">
+    <div class="cursor-ring">
+      <span class="cursor-corner c-tl"></span>
+      <span class="cursor-corner c-tr"></span>
+      <span class="cursor-corner c-bl"></span>
+      <span class="cursor-corner c-br"></span>
+    </div>
+    <div class="cursor-core"></div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
