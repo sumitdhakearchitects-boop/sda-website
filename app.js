@@ -531,17 +531,33 @@
     const form = document.getElementById("inquiry-form");
     const statusEl = document.getElementById("inq-status");
     if (form && statusEl) {
-      form.addEventListener("submit", (e) => {
+      const submitBtn = form.querySelector(".inquiry-submit-btn");
+      form.addEventListener("submit", async (e) => {
         e.preventDefault();
         const name = document.getElementById("inq-name").value.trim();
         const email = document.getElementById("inq-email").value.trim();
         const phone = document.getElementById("inq-phone").value.trim();
         const location = document.getElementById("inq-location").value.trim();
         const message = document.getElementById("inq-message").value.trim();
+        const websiteEl = document.getElementById("inq-website");
+        const website = websiteEl ? websiteEl.value.trim() : "";
+
+        if (website) {
+          form.reset();
+          statusEl.className = "inq-status success";
+          statusEl.textContent = "Thank you — your inquiry has been sent.";
+          return;
+        }
 
         if (!name || !email || !message) {
           statusEl.className = "inq-status error";
           statusEl.textContent = "Please fill in your name, email, and project brief.";
+          return;
+        }
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          statusEl.className = "inq-status error";
+          statusEl.textContent = "Please enter a valid email address.";
           return;
         }
 
@@ -559,12 +575,51 @@
         const mailBody = encodeURIComponent(briefText);
         const mailHref = `mailto:${contact.email}?subject=${mailSubject}&body=${mailBody}`;
 
+        const endpoint = contact.inquiryEndpoint;
+        if (!endpoint) {
+          statusEl.className = "inq-status";
+          statusEl.innerHTML = `
+            <div>Inquiry brief prepared for <strong>${esc(name)}</strong>.</div>
+            <div class="inq-status-actions">
+              <a class="inq-alt-link" href="${esc(mailHref)}">Open Email Draft ↗</a>
+            </div>`;
+          return;
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending Inquiry…";
+        }
         statusEl.className = "inq-status";
-        statusEl.innerHTML = `
-          <div>Inquiry brief prepared for <strong>${esc(name)}</strong>.</div>
-          <div class="inq-status-actions">
-            <a class="inq-alt-link" href="${esc(mailHref)}">Open Email Draft ↗</a>
-          </div>`;
+        statusEl.textContent = "Submitting your inquiry…";
+
+        try {
+          const resp = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ name, email, phone, location, message, website }),
+          });
+          const result = await resp.json().catch(() => ({}));
+          if (resp.ok && result && result.ok) {
+            form.reset();
+            statusEl.className = "inq-status success";
+            statusEl.innerHTML = `Thank you, <strong>${esc(name)}</strong>. Your inquiry has been received by Sumit Dhake Architects.`;
+          } else {
+            throw new Error((result && result.error) || "Submission failed");
+          }
+        } catch (_) {
+          statusEl.className = "inq-status error";
+          statusEl.innerHTML = `
+            <div>Could not submit directly right now. You can send the prepared brief via email:</div>
+            <div class="inq-status-actions">
+              <a class="inq-alt-link" href="${esc(mailHref)}">Open Email Draft ↗</a>
+            </div>`;
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Send Inquiry →";
+          }
+        }
       });
     }
   }

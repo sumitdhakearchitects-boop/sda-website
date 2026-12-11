@@ -1643,10 +1643,28 @@ footer[id] {
   color: #ffffff;
 }
 
+.inq-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.inquiry-submit-btn:disabled {
+  opacity: 0.65;
+  pointer-events: none;
+}
+
 .inq-status {
   font-size: 13px;
   color: var(--ink-soft);
   min-height: 20px;
+}
+
+.inq-status.success {
+  color: #2d5a34;
 }
 
 .inq-status.error {

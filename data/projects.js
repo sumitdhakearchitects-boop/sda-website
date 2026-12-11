@@ -70,7 +70,8 @@ window.SDA_DATA = {
       "email": "info@sdarchitects.in",
       "phone": "020 4412 5494",
       "website": "www.sdarchitects.in",
-      "address": "Pune & Nashik Studios · Commissions Across Maharashtra"
+      "address": "Pune & Nashik Studios · Commissions Across Maharashtra",
+      "inquiryEndpoint": "https://script.google.com/macros/s/AKfycby2tty48SLF4ax7YjcAClTJZTeCYw4xzFgdSzzUgMnMdLR9yWxLRL8Bmmr5SJffxsY/exec"
     }
   },
   "homePortals": [
