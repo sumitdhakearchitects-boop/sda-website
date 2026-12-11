@@ -159,8 +159,43 @@ footer[id] {
   height: 50px;
 }
 
-.header-monogram:hover .brand-logo {
+.header-monogram:hover .brand-logo,
+.header-monogram:hover .sda-monogram {
   transform: scale(1.04);
+}
+
+.sda-monogram {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 0;
+  transition: transform 0.25s ease;
+}
+
+.sda-letter {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #f6f1e9;
+  transition: font-size 0.3s var(--ease-out);
+}
+
+.sda-bar {
+  width: 1.5px;
+  height: 30px;
+  background: var(--bronze-light);
+  opacity: 0.92;
+  transition: height 0.3s var(--ease-out);
+}
+
+.site-header.scrolled .sda-letter {
+  font-size: 22px;
+}
+
+.site-header.scrolled .sda-bar {
+  height: 25px;
 }
 
 .nav-links {
@@ -2306,6 +2341,26 @@ footer[id] {
     height: 40px;
   }
 
+  .sda-monogram {
+    gap: 8px;
+  }
+
+  .sda-letter {
+    font-size: 22px;
+  }
+
+  .sda-bar {
+    height: 25px;
+  }
+
+  .site-header.scrolled .sda-letter {
+    font-size: 19px;
+  }
+
+  .site-header.scrolled .sda-bar {
+    height: 22px;
+  }
+
   .nav-links {
     gap: 16px;
   }
@@ -2442,6 +2497,26 @@ footer[id] {
 
   .site-header.scrolled .brand-logo {
     height: 33px;
+  }
+
+  .sda-monogram {
+    gap: 7px;
+  }
+
+  .sda-letter {
+    font-size: 19px;
+  }
+
+  .sda-bar {
+    height: 22px;
+  }
+
+  .site-header.scrolled .sda-letter {
+    font-size: 17px;
+  }
+
+  .site-header.scrolled .sda-bar {
+    height: 19px;
   }
 
   .nav-links {

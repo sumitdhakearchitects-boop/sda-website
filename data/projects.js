@@ -3,7 +3,7 @@ window.SDA_DATA = {
     "name": "SUMIT DHAKE ARCHITECTS",
     "shortName": "SDA",
     "tagline": "ARCHITECTS · LANDSCAPE · INTERIOR DESIGNER",
-    "principals": "Ar. Sumit Dhake & Ar. Kheta Suthar",
+    "principals": "Ar. Sumit Dhake & Ar. Kheta Sutar",
     "principalRole": "Principal Architects",
     "founded": "2020",
     "headline": "Architecture shaped for city skylines, site potential, and lasting value.",
@@ -20,11 +20,11 @@ window.SDA_DATA = {
         "image": "assets/founders/sumit-dhake.png"
       },
       {
-        "name": "Ar. Kheta Suthar",
+        "name": "Ar. Kheta Sutar",
         "role": "Co-Founder & Principal Architect",
         "education": "B.Arch · D.Y. Patil College of Architecture, Akurdi",
         "focus": "Spatial design, private bungalows, bespoke interiors, material detailing, and coordinated GFC execution.",
-        "image": "assets/founders/kheta-suthar.png"
+        "image": "assets/founders/kheta-sutar.png"
       }
     ],
     "pillars": [
@@ -163,8 +163,8 @@ window.SDA_DATA = {
       "image": "assets/projects/b01.jpg",
       "focus": "center 52%",
       "projectNumber": "01",
-      "title": "Coastal Thatch Pavilion",
-      "meta": "Alibaug, Maharashtra · Coastal Concrete, Brick & Thatch Retreat"
+      "title": "Kinara",
+      "meta": "Alibaug, Maharashtra · Concrete, Brick & Garden Bungalow"
     },
     {
       "image": "assets/projects/00.jpg",
@@ -417,7 +417,7 @@ window.SDA_DATA = {
     },
     {
       "number": "01",
-      "name": "Coastal Thatch Pavilion",
+      "name": "Kinara",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
       "typology": "Coastal Courtyard Farmhouse",
@@ -432,7 +432,7 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Infinity Reflection Pool" }
       ],
       "narrative": [
-        "Set within coastal foliage in Alibaug, Coastal Thatch Pavilion pairs crisp white steel colonnades and raw exposed concrete walls with an upper timber-and-thatch roof canopy. Full-height sliding glass opens the living and dining areas directly onto an infinity-edge reflection pool lined with natural basalt stones.",
+        "Set within coastal foliage in Alibaug, Kinara pairs crisp white steel colonnades and raw exposed concrete walls with an upper timber-and-thatch roof canopy. Full-height sliding glass opens the living and dining areas directly onto an infinity-edge reflection pool lined with natural basalt stones.",
         "On arrival, a shaded gravel court framed by vertical timber slats and an overhead white trellis guides guests past planted stone beds toward a calm, single-level living sequence designed for seamless indoor-outdoor coastal living."
       ],
       "detailCaption": "Entry court perspective showcasing vertical timber privacy screens, white steel trellis colonnades, and coastal garden planting.",
@@ -465,23 +465,23 @@ window.SDA_DATA = {
     },
     {
       "number": "03",
-      "name": "Timber Clerestory Retreat",
+      "name": "Crestline Court",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
-      "typology": "Horizontal Concrete & Teak Estate",
+      "typology": "Horizontal Concrete & Teak Bungalow",
       "location": "Igatpuri, Maharashtra",
       "scaleHighlight": "Twin-Wing Courtyard Pool",
       "cardLayout": "wide-feature",
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Igatpuri, Maharashtra" },
-        { "label": "Typology", "value": "Hill-Country Estate" },
+        { "label": "Typology", "value": "Hill-Country Bungalow" },
         { "label": "Materiality", "value": "Board-Formed Concrete · Teak" },
         { "label": "Key Feature", "value": "Clerestory & Lap Pool" }
       ],
       "narrative": [
-        "Set against lush tree cover in Igatpuri, Timber Clerestory Retreat organizes its living and private bedroom wings under sweeping horizontal roofs anchored by a vertical board-formed concrete shear wall. Rich horizontal cedar and teak siding flanks a transparent glass living pavilion crowned by continuous high clerestory glazing.",
-        "Behind the arrival lawn, both wings mirror each other across a calm central lap pool edged with stone paving and sunken water loungers, framing views through the estate toward a shaded evening fire-pit garden."
+        "Set against lush tree cover in Igatpuri, Crestline Court organizes its living and private bedroom wings under sweeping horizontal roofs anchored by a vertical board-formed concrete shear wall. Rich horizontal cedar and teak siding flanks a transparent glass living pavilion crowned by continuous high clerestory glazing.",
+        "Behind the arrival lawn, both wings mirror each other across a calm central lap pool edged with stone paving and sunken water loungers, framing views through the garden toward a shaded evening fire-pit lawn."
       ],
       "detailCaption": "Dusk perspective between the bedroom and living wings, linked across a central lap pool and stone terrace.",
       "heroImage": "assets/projects/b03.jpg",
@@ -489,7 +489,7 @@ window.SDA_DATA = {
     },
     {
       "number": "04",
-      "name": "Atrium Prism House",
+      "name": "Kshitij",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
       "typology": "Geometric Courtyard Residence",
@@ -504,7 +504,7 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Double-Height Lattice Court" }
       ],
       "narrative": [
-        "Planned for an urban residential plot in Chakan, Pune, Atrium Prism House is framed around a bold terracotta-toned structural portal enclosing a central three-story glazed courtyard. Overhead, a perforated triangular lattice canopy filters harsh afternoon glare while casting geometric shadows into the indoor garden deck.",
+        "Planned for an urban residential plot in Chakan, Pune, Kshitij is framed around a bold terracotta-toned structural portal enclosing a central three-story glazed courtyard. Overhead, a perforated triangular lattice canopy filters harsh afternoon glare while casting geometric shadows into the indoor garden deck.",
         "Along the corner road frontage, cantilevered concrete balcony boxes and textured dark stone facade panels give upper bedrooms shaded private sit-outs overlooking palm-lined perimeter avenues."
       ],
       "detailCaption": "Corner dusk view highlighting textured dark stone volumes, cantilevered concrete balconies, and landscaped stone boundary walls.",
@@ -513,7 +513,7 @@ window.SDA_DATA = {
     },
     {
       "number": "05",
-      "name": "Brick Jaali House",
+      "name": "Jharokha",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
       "typology": "Perforated Brick & Courtyard Home",
@@ -528,7 +528,7 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Two-Story Green Atrium" }
       ],
       "narrative": [
-        "Designed for Dhule's warm climate, Brick Jaali House shields its primary street elevation behind intricate staggered terracotta brick jaali screens punctuated by a circular recessed balcony oculus. At street level, rubble-stone masonry walls and a continuous concrete portal conceal a shaded garden driveway.",
+        "Designed for Dhule's warm climate, Jharokha shields its primary street elevation behind intricate staggered terracotta brick jaali screens punctuated by a circular recessed balcony oculus. At street level, rubble-stone masonry walls and a continuous concrete portal conceal a shaded garden driveway.",
         "Inside, the home opens into a dramatic double-height landscaped courtyard wrapped by a tall geometric steel-lattice screen, timber decking, and stepped water pools that cool incoming breezes naturally."
       ],
       "detailCaption": "Internal double-height courtyard at dusk enclosed by a vine-covered geometric lattice screen and stepped reflection pool.",
@@ -537,22 +537,22 @@ window.SDA_DATA = {
     },
     {
       "number": "06",
-      "name": "Ripple Timber Estate",
+      "name": "Saanjh",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
-      "typology": "Kinetic Fin & Garden Villa",
+      "typology": "Kinetic Fin & Garden Residence",
       "location": "Pimpalgaon, Nashik",
       "scaleHighlight": "Wave Timber Colonnade",
       "cardLayout": "wide-feature",
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Pimpalgaon, Nashik" },
-        { "label": "Typology", "value": "Courtyard Farmhouse" },
+        { "label": "Typology", "value": "Courtyard Residence" },
         { "label": "Materiality", "value": "Carved Timber Fins · Concrete" },
-        { "label": "Key Feature", "value": "Blossom Zen Courtyard" }
+        { "label": "Key Feature", "value": "Blossom Courtyard Court" }
       ],
       "narrative": [
-        "Set amidst vineyards and open estates in Pimpalgaon, Nashik, Ripple Timber Estate greets visitors behind a continuous concrete portal inlaid with sculpted wave-cut vertical timber fins. Floating stone slabs cross a serene entry reflection pond buffered by lush layered planting.",
+        "Set amidst open greenery in Pimpalgaon, Nashik, Saanjh greets visitors behind a continuous concrete portal inlaid with sculpted wave-cut vertical timber fins. Floating stone slabs cross a serene entry reflection pond buffered by lush layered planting.",
         "Beyond the kinetic timber screen, the residence wraps around a tranquil timber-decked inner courtyard anchored by a stone reflection pond, sculptural bonsai trees, a cherry blossom centerpiece, and shaded sitting alcoves."
       ],
       "detailCaption": "Inner sanctuary courtyard framed in timber louvers, curved teak benches, stone water pond, and evening uplighting.",
@@ -561,22 +561,22 @@ window.SDA_DATA = {
     },
     {
       "number": "07",
-      "name": "Aangan Brick Villa",
+      "name": "Ekant",
       "category": "bungalow",
       "categoryLabel": "Bungalows & Houses",
-      "typology": "Brick & Pergola Courtyard Villa",
+      "typology": "Brick & Pergola Courtyard Bungalow",
       "location": "Varangaon, Maharashtra",
       "scaleHighlight": "Colonnaded Lap Pool",
       "cardLayout": "wide-feature",
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Varangaon, Maharashtra" },
-        { "label": "Typology", "value": "Perimeter Farmhouse" },
+        { "label": "Typology", "value": "Courtyard Bungalow" },
         { "label": "Materiality", "value": "Exposed Brick · Teak · Stone" },
         { "label": "Key Feature", "value": "Cloistered Pool Deck" }
       ],
       "narrative": [
-        "Planned in Varangaon as a composed two-level brick and concrete retreat, Aangan Brick Villa uses a slender white pergola colonnade to tie an exposed concrete entry block to a slatted timber veranda screen. Warm exposed-brick upper massing rises calmly above stone pathways and boulder gardens.",
+        "Planned in Varangaon as a composed two-level brick and concrete residence, Ekant uses a slender white pergola colonnade to tie an exposed concrete entry block to a slatted timber veranda screen. Warm exposed-brick upper massing rises calmly above stone pathways and boulder gardens.",
         "Along the private rear lawn, tall vertical teak colonnades enclose an open-to-sky swimming pool court and shaded dining deck, offering serene privacy and dappled daylight throughout the day."
       ],
       "detailCaption": "Private open-sky swimming pool enclosure flanked by vertical teak louver colonnades and sunlit lounge terraces.",
