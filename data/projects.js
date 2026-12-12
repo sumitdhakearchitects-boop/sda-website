@@ -9,7 +9,7 @@ window.SDA_DATA = {
     "headline": "Architecture shaped for city skylines, site potential, and lasting value.",
     "bio": [
       "S D Architects (Sumit Dhake Architects) is an architectural practice in Pune and Nashik, established in 2020. Before founding the studio, both partners practiced at A B Architects in Pune, gaining over a decade of combined experience across urban residential developments, commercial workspaces, private residences, and interiors.",
-      "Across 100L+ Sq.Ft. of high-rise towers, commercial campuses, mixed-use developments, private homes, and interiors, every commission starts with the same goal: getting the highest possible value and design quality out of the plot. Backed by ground-level feasibility, market study, and efficient planning, we take each project from initial concept and facade character through coordinated working drawings so it builds cleanly and stands apart. Rather than repeating a fixed style, every project is shaped around its own site, climate, and brief."
+      "Across 100L+ Sq.Ft. of high-rise towers, commercial campuses, mixed-use developments, private homes, and interiors, every commission starts with the same goal: getting the highest possible value and design quality out of the plot. Backed by thorough site feasibility, market study, and efficient planning, we take each project from initial concept and facade character through coordinated working drawings so it builds cleanly and stands apart. Rather than repeating a fixed style, every project is shaped around its own site, climate, and brief."
     ],
     "founders": [
       {
@@ -36,7 +36,7 @@ window.SDA_DATA = {
       {
         "num": "02",
         "title": "Distinctive Concept & Service",
-        "desc": "Original concepts tailored uniquely to each site, paired with attentive, principal-led client service."
+        "desc": "Original concepts tailored uniquely to each site, paired with attentive service led directly by the principals."
       },
       {
         "num": "03",
@@ -53,7 +53,7 @@ window.SDA_DATA = {
       {
         "num": "01",
         "title": "Master Planning & Zoning",
-        "desc": "Site carrying capacity, statutory compliance, amenity zoning, and clean vehicular-pedestrian circulation."
+        "desc": "Site carrying capacity, statutory compliance, amenity zoning, and clean vehicular and pedestrian circulation."
       },
       {
         "num": "02",
@@ -63,7 +63,7 @@ window.SDA_DATA = {
       {
         "num": "03",
         "title": "GFC & Execution Advisory",
-        "desc": "Coordinated working drawings with structural & MEP consultants, finish schedules, and periodic site reviews."
+        "desc": "Coordinated working drawings synchronized across specialist engineering consultants and allied agencies, curated finish schedules, and periodic site reviews."
       }
     ],
     "contact": {
@@ -116,7 +116,7 @@ window.SDA_DATA = {
     {
       "key": "bungalow",
       "title": "Bungalows & Houses",
-      "subtitle": "Courtyard-centered bungalows, farmhouses, and private estates shaped around climate, natural stone, timber, and water.",
+      "subtitle": "Courtyard centered bungalows, farmhouses, and private estates shaped around climate, natural stone, timber, and water.",
       "href": "bungalows.html",
       "coverImage": "assets/projects/b01.jpg",
       "comingSoon": false
@@ -136,7 +136,7 @@ window.SDA_DATA = {
       "focus": "center 42%",
       "projectNumber": "03",
       "title": "Aurelia Crown",
-      "meta": "Gultekadi, Pune · 3,17,200 Sq.Ft. Twin-Tower Residential"
+      "meta": "Gultekadi, Pune · 3,17,200 Sq.Ft. Twin Tower Residential"
     },
     {
       "image": "assets/projects/06.jpg",
@@ -193,7 +193,7 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Anchored on a 1,39,400 Sq.Ft. site facing Kharadi's 65m arterial corridor, Prism Nexus IT Park is conceptualized as a 16,49,300 Sq.Ft. Grade-A commercial landmark. Twin high-rise office volumes are shaped with vertical solar fins to reduce western heat gain while giving the campus unmistakable presence along the main road.",
-        "Diagonal crystalline sky-atriums slice across the facade to bring daylight deep into large-span work floors and create collaborative breakout zones. A tree-lined arrival podium separates heavy vehicular drop-off from pedestrian walkways leading into the main lobby."
+        "Diagonal crystalline sky atriums slice across the facade to bring daylight deep into wide span work floors and create collaborative breakout zones. A shaded arrival podium separates heavy vehicular drop off from pedestrian walkways leading into the main lobby."
       ],
       "detailCaption": null,
       "heroImage": "assets/projects/06.jpg",
@@ -216,10 +216,10 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "10,06,200 Sq.Ft." }
       ],
       "narrative": [
-        "Envisioned on a 1,55,700 Sq.Ft. parcel fronting a 30m road in Wagholi, Pune, Horizon Courtyard spans 10,06,200 Sq.Ft. of integrated residential and high-street retail space. Three articulated stone-clad residential wings step across the site to form a cohesive skyline while allowing light and air into internal courtyards.",
+        "Envisioned on a 1,55,700 Sq.Ft. parcel fronting a 30m road in Wagholi, Pune, Horizon Courtyard spans 10,06,200 Sq.Ft. of integrated residential and high-street retail space. Three articulated stone clad residential wings step across the site to form a cohesive skyline while allowing light and air into internal courtyards.",
         "At street level, a sweeping cantilevered bronze retail canopy unifies the high-street colonnade and creates shaded pedestrian movement along the entire frontage. The podium plinth cleanly separates retail footfall from residential entry courts."
       ],
-      "detailCaption": "Street-level view highlighting the cantilevered bronze retail canopy, active colonnade, and three-tower skyline.",
+      "detailCaption": "Street level perspective highlighting the cantilevered bronze retail canopy, active colonnade, and three tower skyline.",
       "heroImage": "assets/projects/11.jpg",
       "secondaryImage": "assets/projects/10.jpg"
     },
@@ -240,8 +240,8 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "3,17,200 Sq.Ft." }
       ],
       "narrative": [
-        "Designed for a 43,400 Sq.Ft. plot on a 12m road in Gultekadi, Pune, Aurelia Crown accommodates 3,17,200 Sq.Ft. of saleable residential volume through slender twin stone-and-bronze framed blades. Separating the mass into linked vertical towers improves cross-ventilation and gives residences dual-aspect natural light.",
-        "Elevated sky-bridges tie the two wings together visually and functionally at upper levels, while the base settles onto a landscaped dark-stone arrival podium. From street approach to aerial skyline, the scheme balances vertical ambition with clean structural repeatability."
+        "Designed for a 43,400 Sq.Ft. plot on a 12m road in Gultekadi, Pune, Aurelia Crown accommodates 3,17,200 Sq.Ft. of saleable residential volume through slender twin stone and bronze framed blades. Separating the mass into linked vertical towers improves cross ventilation and gives residences dual aspect natural light.",
+        "Elevated sky bridges tie the two wings together visually and functionally at upper levels, while the base settles onto a landscaped dark stone arrival podium. From street approach to aerial skyline, the scheme balances vertical ambition with clean structural repeatability."
       ],
       "detailCaption": "Full aerial context illustrating the tower's vertical scale, podium deck, and surrounding urban connectivity across Gultekadi.",
       "heroImage": "assets/projects/05.jpg",
@@ -265,9 +265,9 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Located along a 24m road in Salisbury Park, Pune, Skyline Crest is planned as a 1,15,700 Sq.Ft. residential tower on a 22,300 Sq.Ft. plot. Fluid wraparound curved balcony bands wrap the elevation, softening the tower silhouette while maximizing corner views and daylight across every floor.",
-        "Warm timber-toned balcony soffits contrast with a sculpted concrete arrival arch at the base. At the crown, the design culminates in a landscaped rooftop sky-deck featuring a cantilevered brass-screened lounge, a perforated spiral staircase, and outdoor seating terraces."
+        "Warm timber balcony soffits contrast with a sculpted concrete arrival arch at the base. At the crown, the design culminates in a landscaped rooftop sky deck featuring a cantilevered perforated brass lounge, a sculptural spiral staircase, and outdoor seating terraces."
       ],
-      "detailCaption": "Rooftop Sky-Deck: Cantilevered geometric brass-screened lounge, perforated spiral staircase, and landscaped terrace deck.",
+      "detailCaption": "Rooftop Sky Deck: Cantilevered geometric brass lounge, perforated spiral staircase, and landscaped terrace deck.",
       "heroImage": "assets/projects/02.jpg",
       "secondaryImage": "assets/projects/02a.jpg"
     },
@@ -288,7 +288,7 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "1,68,000 Sq.Ft." }
       ],
       "narrative": [
-        "Designed for a compact 12,200 Sq.Ft. plot fronting the 45m Sinhagad Road corridor in Pune, Business One delivers 1,68,000 Sq.Ft. of commercial tower volume. A sweeping curved dark curtain-glass facade maximizes street visibility from every approach angle on the arterial road.",
+        "Designed for a compact 12,200 Sq.Ft. plot fronting the 45m Sinhagad Road corridor in Pune, Business One delivers 1,68,000 Sq.Ft. of commercial tower volume. A sweeping curved dark curtain glass facade maximizes street visibility from every approach angle on the arterial road.",
         "Backlit bronze vertical louvers wrap the curved edge to regulate glare while turning the building into a glowing evening landmark. Efficient core placement keeps commercial floor plates open and flexible for corporate tenants and clinics."
       ],
       "detailCaption": null,
@@ -313,7 +313,7 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Planned across a 70,000 Sq.Ft. site along an 18m corridor in Mundhawa, Pune, Meridian Enclave brings together 3,35,000 Sq.Ft. of residential and retail development. Two perpendicular residential wings are positioned to avoid overlooking while opening views across the surrounding precinct.",
-        "Beneath the towers, a continuous three-level stone-louvered retail podium screens structured parking and organizes commercial frontage neatly along the street. A cantilevered porte-cochere marks the residential arrival court apart from the retail buzz."
+        "Beneath the towers, a continuous three level stone louver retail podium screens structured parking and organizes commercial frontage neatly along the street. A cantilevered porte cochere marks the residential arrival court apart from the retail buzz."
       ],
       "detailCaption": null,
       "heroImage": "assets/projects/09.jpg",
@@ -337,9 +337,9 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Set on a 40,200 Sq.Ft. plot along a 30m road in Sus, Pune, Kiran Sora combines 2,39,500 Sq.Ft. of mixed-use residential and retail programming. The street edge is activated by a prominent double-height retail podium that gives high-street showrooms strong visibility from the main road.",
-        "Warm-beige residential towers rise cleanly behind the commercial plinth, maintaining privacy and acoustic separation for residents above. A timber-lined colonnade and landscaped pedestrian forecourt give the evening streetscape a welcoming neighborhood scale."
+        "Warm beige residential towers rise cleanly behind the commercial plinth, maintaining privacy and acoustic separation for residents above. A timber colonnade and landscaped pedestrian forecourt give the evening streetscape a welcoming neighborhood scale."
       ],
-      "detailCaption": "Evening perspective of the double-height timber-lined high-street retail colonnade and landscaped pedestrian forecourt.",
+      "detailCaption": "Evening perspective of the double-height timber retail colonnade and landscaped pedestrian forecourt.",
       "heroImage": "assets/projects/07.jpg",
       "secondaryImage": "assets/projects/08.jpg"
     },
@@ -360,10 +360,10 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "1,40,000 Sq.Ft." }
       ],
       "narrative": [
-        "Positioned along an 18m corridor in Sus, Pune, Kiran Skyra organizes 1,40,000 Sq.Ft. of saleable residential space across a 31,200 Sq.Ft. site. Multi-level podium parking is integrated seamlessly behind a rhythmic vertical fin screen, turning what is normally a utilitarian base into a composed architectural plinth.",
-        "Above the podium, dual residential wings open toward daylight and prevailing breezes while keeping structural grids straightforward for execution. The upper deck crowns the scheme with a glazed clubhouse pavilion, a landscaped terrace lawn, a circular water fountain, and a sky-deck lounge."
+        "Positioned along an 18m corridor in Sus, Pune, Kiran Skyra organizes 1,40,000 Sq.Ft. of saleable residential space across a 31,200 Sq.Ft. site. Structured podium parking is integrated seamlessly behind a rhythmic vertical fin screen, turning what is normally a utilitarian base into a composed architectural plinth.",
+        "Above the podium, dual residential wings open toward daylight and prevailing breezes while keeping structural grids straightforward for execution. The upper deck crowns the scheme with a glazed clubhouse pavilion, a landscaped terrace lawn, a circular water fountain, and a sky deck lounge."
       ],
-      "detailCaption": "Rooftop Amenity Deck: Glazed clubhouse pavilion, landscaped terrace lawn, circular water fountain, and sky-deck lounge.",
+      "detailCaption": "Rooftop Amenity Deck: Glazed clubhouse pavilion, landscaped terrace lawn, circular water fountain, and sky deck lounge.",
       "heroImage": "assets/projects/03.jpg",
       "secondaryImage": "assets/projects/03a.jpg"
     },
@@ -384,7 +384,7 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "3,15,000 Sq.Ft." }
       ],
       "narrative": [
-        "Positioned along Baner's 30m avenue on a 56,000 Sq.Ft. site, Namo Ville is conceived as a 3,15,000 Sq.Ft. mixed-use residential and retail tower. Alternating white and slate stone-clad facade bands break down the horizontal scale and establish a crisp rhythmic grid across the elevation.",
+        "Positioned along Baner's 30m avenue on a 56,000 Sq.Ft. site, Namo Ville is conceived as a 3,15,000 Sq.Ft. mixed-use residential and retail tower. Alternating white and slate stone facade bands break down the horizontal scale and establish a crisp rhythmic grid across the elevation.",
         "Backlit vertical light slits highlight the tower corners after dusk, giving the building a clear identity along Baner's urban corridor. An elevated retail plinth anchors the ground plane with direct road frontage and generous pedestrian setbacks."
       ],
       "detailCaption": null,
@@ -409,9 +409,9 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Set on a 15,000 Sq.Ft. plot along a 12m road in Vise Chauk, Nashik, Pushkaraj Apartment is conceived as an urban residential tower totaling 71,100 Sq.Ft. of saleable area. Crisp white vertical blade walls anchor the elevation, giving the compact corner massing strong vertical presence without cluttering the floor plates.",
-        "Deep recessed balconies framed with warm bronze lighting bring rhythm and solar shading to every apartment level. At ground level, a secured stilt arrival court leads into a double-height entrance lounge finished in dark green marble, warm cove-lit brass soffits, and an arrival water feature."
+        "Deep recessed balconies framed with warm bronze lighting bring rhythm and solar shading to every apartment level. At ground level, a secured stilt arrival court leads into a double-height entrance lounge finished in dark green marble, warm recessed brass soffits, and an arrival water feature."
       ],
-      "detailCaption": "Double-height entrance lounge framed in dark green marble with cove-lit warm brass soffits and an arrival water court.",
+      "detailCaption": "Double-height entrance lounge framed in dark green marble with warm recessed brass soffits and an arrival water court.",
       "heroImage": "assets/projects/01.jpg",
       "secondaryImage": "assets/projects/01a.jpg"
     },
@@ -432,8 +432,8 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Infinity Reflection Pool" }
       ],
       "narrative": [
-        "Set within coastal foliage in Alibaug, Kinara pairs crisp white steel colonnades and raw exposed concrete walls with an upper timber-and-thatch roof canopy. Full-height sliding glass opens the living and dining areas directly onto an infinity-edge reflection pool lined with natural basalt stones.",
-        "On arrival, a shaded gravel court framed by vertical timber slats and an overhead white trellis guides guests past planted stone beds toward a calm, single-level living sequence designed for seamless indoor-outdoor coastal living."
+        "Set within coastal foliage in Alibaug, Kinara pairs crisp white steel colonnades and raw exposed concrete walls with an upper timber and thatch roof canopy. Full height sliding glass opens the living and dining areas directly onto an infinity edge reflection pool lined with natural basalt stones.",
+        "On arrival, a shaded gravel court framed by vertical timber slats and an overhead white trellis guides guests past planted stone beds toward a calm, single level living sequence designed for seamless indoor and outdoor coastal living."
       ],
       "detailCaption": "Entry court perspective showcasing vertical timber privacy screens, white steel trellis colonnades, and coastal garden planting.",
       "heroImage": "assets/projects/b01.jpg",
@@ -457,9 +457,9 @@ window.SDA_DATA = {
       ],
       "narrative": [
         "Occupying a corner plot in Bhusawal, Vinayaka Residence composes layered volumes of honed dark basalt cladding, warm vertical teak battens, and recessed cantilevered balconies. White marble gate walls and rhythmic louver fins anchor the street boundary while maintaining generous privacy for the garden inside.",
-        "Tucked behind the basalt perimeter wall, the residence opens onto an intimate timber-decked swimming pool court detailed with vertical fenestration slits, cove-lit veranda ceilings, and direct flow from the kitchen and family lounge."
+        "Tucked behind the basalt perimeter wall, the residence opens onto an intimate timber decked swimming pool court detailed with vertical fenestration slits, recessed veranda lighting, and direct flow from the kitchen and family lounge."
       ],
-      "detailCaption": "Private timber-decked courtyard pool sheltered behind textured dark basalt perimeter walls and cove-lit sliding terraces.",
+      "detailCaption": "Private timber decked courtyard pool sheltered behind textured dark basalt perimeter walls and illuminated sliding terraces.",
       "heroImage": "assets/projects/b02.jpg",
       "secondaryImage": "assets/projects/b02a.jpg"
     },
@@ -470,18 +470,18 @@ window.SDA_DATA = {
       "categoryLabel": "Bungalows & Houses",
       "typology": "Horizontal Concrete & Teak Bungalow",
       "location": "Igatpuri, Maharashtra",
-      "scaleHighlight": "Twin-Wing Courtyard Pool",
+      "scaleHighlight": "Twin Wing Courtyard Pool",
       "cardLayout": "wide-feature",
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Igatpuri, Maharashtra" },
-        { "label": "Typology", "value": "Hill-Country Bungalow" },
-        { "label": "Materiality", "value": "Board-Formed Concrete · Teak" },
+        { "label": "Typology", "value": "Hillside Bungalow" },
+        { "label": "Materiality", "value": "Exposed Concrete · Teak" },
         { "label": "Key Feature", "value": "Clerestory & Lap Pool" }
       ],
       "narrative": [
-        "Set against lush tree cover in Igatpuri, Crestline Court organizes its living and private bedroom wings under sweeping horizontal roofs anchored by a vertical board-formed concrete shear wall. Rich horizontal cedar and teak siding flanks a transparent glass living pavilion crowned by continuous high clerestory glazing.",
-        "Behind the arrival lawn, both wings mirror each other across a calm central lap pool edged with stone paving and sunken water loungers, framing views through the garden toward a shaded evening fire-pit lawn."
+        "Set against lush tree cover in Igatpuri, Crestline Court organizes its living and private bedroom wings under sweeping horizontal roofs anchored by a vertical textured concrete shear wall. Rich horizontal cedar and teak siding flanks a transparent glass living pavilion crowned by continuous high clerestory glazing.",
+        "Behind the arrival lawn, both wings mirror each other across a calm central lap pool edged with stone paving and sunken water loungers, framing views through the garden toward a shaded evening fire pit lawn."
       ],
       "detailCaption": "Dusk perspective between the bedroom and living wings, linked across a central lap pool and stone terrace.",
       "heroImage": "assets/projects/b03.jpg",
@@ -494,18 +494,18 @@ window.SDA_DATA = {
       "categoryLabel": "Bungalows & Houses",
       "typology": "Geometric Courtyard Residence",
       "location": "Chakan, Pune",
-      "scaleHighlight": "Triangular Sky-Atrium",
+      "scaleHighlight": "Triangular Sky Atrium",
       "cardLayout": "wide-feature",
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Chakan, Pune" },
-        { "label": "Typology", "value": "Three-Level Residence" },
+        { "label": "Typology", "value": "Three Level Residence" },
         { "label": "Materiality", "value": "Terracotta Stucco · Basalt" },
-        { "label": "Key Feature", "value": "Double-Height Lattice Court" }
+        { "label": "Key Feature", "value": "Double Height Lattice Court" }
       ],
       "narrative": [
-        "Planned for an urban residential plot in Chakan, Pune, Kshitij is framed around a bold terracotta-toned structural portal enclosing a central three-story glazed courtyard. Overhead, a perforated triangular lattice canopy filters harsh afternoon glare while casting geometric shadows into the indoor garden deck.",
-        "Along the corner road frontage, cantilevered concrete balcony boxes and textured dark stone facade panels give upper bedrooms shaded private sit-outs overlooking palm-lined perimeter avenues."
+        "Planned for an urban residential plot in Chakan, Pune, Kshitij is framed around a bold terracotta structural portal enclosing a central three story glazed courtyard. Overhead, a perforated triangular lattice canopy filters harsh afternoon glare while casting geometric shadows into the indoor garden deck.",
+        "Along the corner road frontage, cantilevered concrete balcony boxes and textured dark stone facade panels give upper bedrooms shaded private sit outs overlooking palm bordered perimeter avenues."
       ],
       "detailCaption": "Corner dusk view highlighting textured dark stone volumes, cantilevered concrete balconies, and landscaped stone boundary walls.",
       "heroImage": "assets/projects/b04.jpg",
@@ -523,15 +523,15 @@ window.SDA_DATA = {
       "isSample": false,
       "specs": [
         { "label": "Location", "value": "Dhule, Maharashtra" },
-        { "label": "Typology", "value": "Climate-Responsive House" },
+        { "label": "Typology", "value": "Climate Sensitive Home" },
         { "label": "Materiality", "value": "Clay Brick Jaali · Stone" },
-        { "label": "Key Feature", "value": "Two-Story Green Atrium" }
+        { "label": "Key Feature", "value": "Two Story Green Atrium" }
       ],
       "narrative": [
-        "Designed for Dhule's warm climate, Jharokha shields its primary street elevation behind intricate staggered terracotta brick jaali screens punctuated by a circular recessed balcony oculus. At street level, rubble-stone masonry walls and a continuous concrete portal conceal a shaded garden driveway.",
-        "Inside, the home opens into a dramatic double-height landscaped courtyard wrapped by a tall geometric steel-lattice screen, timber decking, and stepped water pools that cool incoming breezes naturally."
+        "Designed for Dhule's warm climate, Jharokha shields its primary street elevation behind intricate staggered terracotta brick jaali screens punctuated by a circular recessed balcony oculus. At street level, natural stone masonry walls and a continuous concrete portal conceal a shaded garden driveway.",
+        "Inside, the home opens into a dramatic double-height landscaped courtyard wrapped by a tall geometric steel lattice screen, timber decking, and stepped water pools that cool incoming breezes naturally."
       ],
-      "detailCaption": "Internal double-height courtyard at dusk enclosed by a vine-covered geometric lattice screen and stepped reflection pool.",
+      "detailCaption": "Internal double-height courtyard at dusk enclosed by an overgrown geometric lattice screen and stepped reflection pool.",
       "heroImage": "assets/projects/b05.jpg",
       "secondaryImage": "assets/projects/b05a.jpg"
     },
@@ -552,8 +552,8 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Blossom Courtyard Court" }
       ],
       "narrative": [
-        "Set amidst open greenery in Pimpalgaon, Nashik, Saanjh greets visitors behind a continuous concrete portal inlaid with sculpted wave-cut vertical timber fins. Floating stone slabs cross a serene entry reflection pond buffered by lush layered planting.",
-        "Beyond the kinetic timber screen, the residence wraps around a tranquil timber-decked inner courtyard anchored by a stone reflection pond, sculptural bonsai trees, a cherry blossom centerpiece, and shaded sitting alcoves."
+        "Set amidst open greenery in Pimpalgaon, Nashik, Saanjh greets visitors behind a continuous concrete portal inlaid with sculpted wave timber fins. Floating stone slabs cross a serene entry reflection pond buffered by lush layered planting.",
+        "Beyond the kinetic timber screen, the residence wraps around a tranquil timber decked inner courtyard anchored by a stone reflection pond, sculptural bonsai trees, a cherry blossom centerpiece, and shaded sitting alcoves."
       ],
       "detailCaption": "Inner sanctuary courtyard framed in timber louvers, curved teak benches, stone water pond, and evening uplighting.",
       "heroImage": "assets/projects/b06.jpg",
@@ -576,10 +576,10 @@ window.SDA_DATA = {
         { "label": "Key Feature", "value": "Cloistered Pool Deck" }
       ],
       "narrative": [
-        "Planned in Varangaon as a composed two-level brick and concrete residence, Ekant uses a slender white pergola colonnade to tie an exposed concrete entry block to a slatted timber veranda screen. Warm exposed-brick upper massing rises calmly above stone pathways and boulder gardens.",
-        "Along the private rear lawn, tall vertical teak colonnades enclose an open-to-sky swimming pool court and shaded dining deck, offering serene privacy and dappled daylight throughout the day."
+        "Planned in Varangaon as a composed two level brick and concrete residence, Ekant uses a slender white pergola colonnade to tie an exposed concrete entry block to a slatted timber veranda screen. Warm exposed brick upper massing rises calmly above stone pathways and boulder gardens.",
+        "Along the private rear lawn, tall vertical teak colonnades enclose an open sky swimming pool court and shaded dining deck, offering serene privacy and dappled daylight throughout the day."
       ],
-      "detailCaption": "Private open-sky swimming pool enclosure flanked by vertical teak louver colonnades and sunlit lounge terraces.",
+      "detailCaption": "Private open sky swimming pool enclosure flanked by vertical teak louver colonnades and sunlit lounge terraces.",
       "heroImage": "assets/projects/b07.jpg",
       "secondaryImage": "assets/projects/b07a.jpg"
     },
@@ -600,7 +600,7 @@ window.SDA_DATA = {
         { "label": "Palette", "value": "Travertine · Teak · Linen" }
       ],
       "narrative": [
-        "This sample interior study shows how material restraint shapes warm, livable spaces across residences and double-height arrival lobbies. Full-height honed travertine walls are balanced by vertical acoustic timber slats and concealed cove lighting that softens the architectural volume.",
+        "This sample interior study shows how material restraint shapes warm, livable spaces across residences and double-height arrival lobbies. Floor to ceiling honed travertine walls are balanced by vertical acoustic timber slats and concealed warm lighting that softens the architectural volume.",
         "Expansive glazing connects the seating lounge directly to a landscaped garden court, letting natural daylight shift the tone of the stone from morning to dusk. Real interior commissions will replace this preview as the photography archive grows."
       ],
       "detailCaption": "Sample concept placeholder. Replace with real interior photography or renders in projects.json.",

@@ -532,13 +532,19 @@
     const statusEl = document.getElementById("inq-status");
     if (form && statusEl) {
       const submitBtn = form.querySelector(".inquiry-submit-btn");
+      let lastSubmitAt = 0;
+      const cleanInqField = (val, maxLen, stripFormula) => {
+        let out = String(val ?? "").replace(/[\u0000-\u001F\u007F]/g, " ").trim().slice(0, maxLen);
+        if (stripFormula && /^[=+\-@]/.test(out)) out = "'" + out;
+        return out;
+      };
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
-        const name = document.getElementById("inq-name").value.trim();
-        const email = document.getElementById("inq-email").value.trim();
-        const phone = document.getElementById("inq-phone").value.trim();
-        const location = document.getElementById("inq-location").value.trim();
-        const message = document.getElementById("inq-message").value.trim();
+        const name = cleanInqField(document.getElementById("inq-name").value, 120, true);
+        const email = cleanInqField(document.getElementById("inq-email").value, 160, false);
+        const phone = cleanInqField(document.getElementById("inq-phone").value, 32, false);
+        const location = cleanInqField(document.getElementById("inq-location").value, 120, true);
+        const message = cleanInqField(document.getElementById("inq-message").value, 2500, true);
         const websiteEl = document.getElementById("inq-website");
         const website = websiteEl ? websiteEl.value.trim() : "";
 
@@ -546,6 +552,12 @@
           form.reset();
           statusEl.className = "inq-status success";
           statusEl.textContent = "Thank you — your inquiry has been sent.";
+          return;
+        }
+
+        if (Date.now() - lastSubmitAt < 8000) {
+          statusEl.className = "inq-status error";
+          statusEl.textContent = "Please wait a few seconds before sending another inquiry.";
           return;
         }
 
@@ -601,6 +613,7 @@
           });
           const result = await resp.json().catch(() => ({}));
           if (resp.ok && result && result.ok) {
+            lastSubmitAt = Date.now();
             form.reset();
             statusEl.className = "inq-status success";
             statusEl.innerHTML = `Thank you, <strong>${esc(name)}</strong>. Your inquiry has been received by Sumit Dhake Architects.`;
