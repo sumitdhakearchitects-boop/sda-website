@@ -2319,7 +2319,40 @@ footer[id] {
 /* --------------------------------------------------------------------------
    RESPONSIVE BREAKPOINTS
    -------------------------------------------------------------------------- */
-@media (max-width: 1024px) {
+@media (min-width: 721px) and (max-width: 1024px) {
+  .founders-grid {
+    gap: 24px;
+  }
+
+  .founder-card {
+    grid-template-columns: 118px 1fr;
+    gap: 16px;
+  }
+
+  .chapter-plaque {
+    margin-right: -54px;
+    padding: 24px 26px 24px 0;
+  }
+
+  .chapter-spread.is-reversed .chapter-plaque {
+    margin-left: -54px;
+    padding: 24px 0 24px 26px;
+  }
+
+  .chapter-title {
+    font-size: clamp(28px, 3.6vw, 40px);
+  }
+
+  .studio-band-inner {
+    gap: 28px;
+  }
+
+  .footer-top-grid {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 720px) {
   .site-header {
     grid-template-columns: 1fr auto 1fr;
   }
