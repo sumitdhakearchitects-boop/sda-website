@@ -1148,6 +1148,31 @@ footer[id] {
   color: var(--muted-light);
 }
 
+.folio-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(18px, 2.2vw, 28px);
+  margin-top: clamp(22px, 2.6vw, 34px);
+}
+
+.folio-extra-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.folio-extra-item {
+  min-width: 0;
+}
+
+.folio-extra-item .media-box {
+  aspect-ratio: 16 / 10;
+}
+
+.folio-extra-item .media-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 /* Asymmetric Single-Plate Stage (Alternating Left / Right Placard) */
 .folio-asymmetric-stage {
   display: grid;
@@ -2046,6 +2071,30 @@ footer[id] {
   display: block;
 }
 
+.case-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(18px, 2.4vw, 28px);
+  margin-top: clamp(30px, 3.5vw, 48px);
+  padding-top: clamp(24px, 3vw, 36px);
+  border-top: 1px solid rgba(200, 173, 127, 0.25);
+}
+
+.case-extra-item {
+  margin: 0;
+  min-width: 0;
+}
+
+.case-extra-item .case-plate-sub {
+  aspect-ratio: 16 / 10;
+}
+
+.case-extra-item .case-plate-sub img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .entry-narrative {
   font-size: 15.5px;
   line-height: 1.72;
@@ -2409,6 +2458,9 @@ footer[id] {
   .folio-offset-row,
   .folio-asymmetric-stage,
   .folio-asymmetric-stage.is-flipped,
+  .folio-extra-grid,
+  .folio-extra-grid.cols-3,
+  .case-extra-grid,
   .visual-portrait-diptych,
   .visual-portrait-diptych-flip,
   .studio-band-inner,
@@ -2771,11 +2823,11 @@ footer[id] {
   }
 
   .hero-dot {
-    width: 20px;
+    width: 17px;
   }
 
   .hero-dot.active {
-    width: 34px;
+    width: 30px;
   }
 
   .hero-slide-caption {

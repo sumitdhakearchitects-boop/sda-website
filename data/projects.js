@@ -14,7 +14,7 @@ window.SDA_DATA = {
     "founders": [
       {
         "name": "Ar. Sumit Dhake",
-        "role": "Co-Founder & Principal Architect",
+        "role": "Founder & Principal Architect",
         "education": "B.Arch · D.Y. Patil College of Architecture, Nerul",
         "focus": "Urban master planning, high-rise residential & commercial façades, statutory & FSI feasibility, and developer advisory.",
         "image": "assets/founders/sumit-dhake.png"
@@ -76,41 +76,41 @@ window.SDA_DATA = {
   },
   "homePortals": [
     {
-      "eyebrow": "Urban Living",
-      "title": "Residential",
-      "subtitle": "High-rise towers, podium communities, and urban apartment living across Pune and Nashik.",
+      "eyebrow": "Urban Living & Workplaces",
+      "title": "Residential & Commercial",
+      "subtitle": "High-rise residential towers, arterial office buildings, and vibrant mixed use streetscapes across Pune and Nashik.",
       "href": "developments.html",
       "coverImage": "assets/projects/11.jpg"
     },
     {
-      "eyebrow": "Workplaces & Retail",
-      "title": "Commercial",
-      "subtitle": "Grade-A IT campuses, arterial office towers, and double-height high-street retail podiums.",
-      "href": "developments.html",
-      "coverImage": "assets/projects/06.jpg"
-    },
-    {
       "eyebrow": "Private Residences",
-      "title": "Bungalows",
-      "subtitle": "Courtyard bungalows, private retreats, and coastal farmhouses shaped around climate, stone, timber, and daylight.",
+      "title": "Bungalows & Houses",
+      "subtitle": "Courtyard bungalows, private retreats, and coastal residences shaped around climate, stone, timber, and daylight.",
       "href": "bungalows.html",
       "coverImage": "assets/projects/b03a.jpg"
     },
     {
       "eyebrow": "Spatial Design",
       "title": "Interiors",
-      "subtitle": "Travertine lounges, warm acoustic timber paneling, double-height suites, and refined spatial craft.",
+      "subtitle": "Executive suites, marble boardrooms, curved fluted glass corridors, and tailored workplace environments.",
       "href": "interiors.html",
-      "coverImage": "assets/projects/sample-interior.jpg"
+      "coverImage": "assets/projects/i01.jpg"
+    },
+    {
+      "eyebrow": "Leisure & Public Destinations",
+      "title": "Hospitality & Institutional",
+      "subtitle": "Waterfront resorts, arrival rotundas, landscaped dining pavilions, and destination architecture set within nature.",
+      "href": "hospitality.html",
+      "coverImage": "assets/projects/h01.jpg"
     }
   ],
   "categories": [
     {
       "key": "res-com",
       "title": "Residential & Commercial",
-      "subtitle": "High-rise towers, mixed-use high-street podiums, and Grade-A IT campuses across Pune and Nashik.",
+      "subtitle": "High-rise towers, mixed use high street podiums, and Grade A office towers across Pune and Nashik.",
       "href": "developments.html",
-      "coverImage": "assets/projects/06.jpg",
+      "coverImage": "assets/projects/11.jpg",
       "comingSoon": false
     },
     {
@@ -124,10 +124,18 @@ window.SDA_DATA = {
     {
       "key": "interior",
       "title": "Interiors",
-      "subtitle": "Travertine lounges, warm acoustic timber paneling, double-height suites, and refined spatial materiality.",
+      "subtitle": "Executive suites, marble boardrooms, curved fluted glass passages, and warm architectural woodwork.",
       "href": "interiors.html",
-      "coverImage": "assets/projects/sample-interior.jpg",
-      "comingSoon": true
+      "coverImage": "assets/projects/i01.jpg",
+      "comingSoon": false
+    },
+    {
+      "key": "hospitality",
+      "title": "Hospitality & Institutional",
+      "subtitle": "Waterfront resorts, grand arrival courts, infinity pools, and serene civic architecture anchored in landscape.",
+      "href": "hospitality.html",
+      "coverImage": "assets/projects/h01.jpg",
+      "comingSoon": false
     }
   ],
   "heroSlides": [
@@ -165,6 +173,13 @@ window.SDA_DATA = {
       "projectNumber": "01",
       "title": "Kinara",
       "meta": "Alibaug, Maharashtra · Concrete, Brick & Garden Bungalow"
+    },
+    {
+      "image": "assets/projects/h03.jpg",
+      "focus": "center 46%",
+      "projectNumber": "01",
+      "title": "Sarovar Retreat",
+      "meta": "Gangapur Dam, Nashik · Waterfront Hospitality & Masterplan"
     },
     {
       "image": "assets/projects/00.jpg",
@@ -216,7 +231,7 @@ window.SDA_DATA = {
         { "label": "Project Saleable", "value": "10,06,200 Sq.Ft." }
       ],
       "narrative": [
-        "Envisioned on a 1,55,700 Sq.Ft. parcel fronting a 30m road in Wagholi, Pune, Horizon Courtyard spans 10,06,200 Sq.Ft. of integrated residential and high-street retail space. Three articulated stone clad residential wings step across the site to form a cohesive skyline while allowing light and air into internal courtyards.",
+        "Envisioned on a 1,55,700 Sq.Ft. parcel fronting a 30m road in Wagholi, Pune, Horizon Courtyard spans 10,06,200 Sq.Ft. of integrated residential and high street retail space. Three articulated warm bronze residential wings step across the site to form a cohesive skyline while allowing light and air into internal courtyards.",
         "At street level, a sweeping cantilevered bronze retail canopy unifies the high-street colonnade and creates shaded pedestrian movement along the entire frontage. The podium plinth cleanly separates retail footfall from residential entry courts."
       ],
       "detailCaption": "Street level perspective highlighting the cantilevered bronze retail canopy, active colonnade, and three tower skyline.",
@@ -584,28 +599,82 @@ window.SDA_DATA = {
       "secondaryImage": "assets/projects/b07a.jpg"
     },
     {
-      "number": "12",
-      "name": "Travertine & Teak Residence",
+      "number": "01",
+      "name": "Right Foundation Office",
       "category": "interior",
       "categoryLabel": "Interiors",
-      "typology": "Double-Height Living & Lounge",
-      "location": "Pune",
-      "scaleHighlight": "5,200 Sq.Ft. Interior",
+      "typology": "Corporate Headquarters & Executive Suites",
+      "location": "Nashik",
+      "scaleHighlight": "Tailored Workplace Interior",
       "cardLayout": "split-right",
-      "isSample": true,
       "specs": [
-        { "label": "Location", "value": "Pune (Sample)" },
-        { "label": "Interior Area", "value": "5,200 Sq.Ft." },
-        { "label": "Scope", "value": "Turnkey Interior" },
-        { "label": "Palette", "value": "Travertine · Teak · Linen" }
+        { "label": "Location", "value": "Nashik" },
+        { "label": "Typology", "value": "Corporate Headquarters" },
+        { "label": "Scope", "value": "Complete Interior Architecture" },
+        { "label": "Palette", "value": "Travertine · Fluted Glass · Brass" }
       ],
       "narrative": [
-        "This sample interior study shows how material restraint shapes warm, livable spaces across residences and double-height arrival lobbies. Floor to ceiling honed travertine walls are balanced by vertical acoustic timber slats and concealed warm lighting that softens the architectural volume.",
-        "Expansive glazing connects the seating lounge directly to a landscaped garden court, letting natural daylight shift the tone of the stone from morning to dusk. Real interior commissions will replace this preview as the photography archive grows."
+        "Designed as a serene corporate headquarters, the Right Foundation Office pairs warm sculptural stone reception surfaces with sweeping curved fluted glass partitions that guide natural daylight deep into the workspace.",
+        "Acoustic timber paneling, recessed linear brass accents, and bookmatched marble tables establish an understated material rhythm across the director suites, collaborative lounge, and executive boardroom."
       ],
-      "detailCaption": "Sample concept placeholder. Replace with real interior photography or renders in projects.json.",
-      "heroImage": "assets/projects/sample-interior.jpg",
-      "secondaryImage": null
+      "detailCaption": "Curved fluted glass corridor linking executive cabins and workspace zones.",
+      "heroImage": "assets/projects/i01.jpg",
+      "secondaryImage": "assets/projects/i02.jpg",
+      "extraPlates": [
+        {
+          "image": "assets/projects/i03.jpg",
+          "caption": "Director Suite · Warm Veneer & Linear Lighting"
+        },
+        {
+          "image": "assets/projects/i04.jpg",
+          "caption": "Executive Boardroom · Bookmatched Marble & Acoustic Wall"
+        },
+        {
+          "image": "assets/projects/i05.jpg",
+          "caption": "Arrival Gallery · Curved Fluted Glass & Lounge"
+        }
+      ]
+    },
+    {
+      "number": "01",
+      "name": "Sarovar Retreat",
+      "category": "hospitality",
+      "categoryLabel": "Hospitality & Institutional",
+      "typology": "Waterfront Hospitality & Retreat Masterplan",
+      "location": "Gangapur Dam, Nashik",
+      "scaleHighlight": "Lakeside Destination Resort",
+      "cardLayout": "hero-wide",
+      "specs": [
+        { "label": "Location", "value": "Gangapur Dam, Nashik" },
+        { "label": "Typology", "value": "Waterfront Resort Masterplan" },
+        { "label": "Scope", "value": "Masterplan & Architectural Design" },
+        { "label": "Palette", "value": "Natural Stone · Bamboo · Corten & Water" }
+      ],
+      "narrative": [
+        "Overlooking the tranquil waters of Gangapur Dam in Nashik, Sarovar Retreat is organized around a sculptural circular arrival rotunda framed by an organic woven timber canopy and landscaped arrival gardens.",
+        "Terraced colonnades step down toward the waterfront, linking an open air bamboo atrium lounge, sunken fire pit courts, shaded woodland dining pavilions, and an infinity pool edge looking directly across the backwaters."
+      ],
+      "detailCaption": "Circular arrival rotunda framed by a woven timber canopy and natural stone entry walls.",
+      "heroImage": "assets/projects/h02.jpg",
+      "secondaryImage": "assets/projects/h01.jpg",
+      "extraPlates": [
+        {
+          "image": "assets/projects/h03.jpg",
+          "caption": "Evening Court · Sunken Fire Pit & Timber Deck"
+        },
+        {
+          "image": "assets/projects/h04.jpg",
+          "caption": "Poolside Colonnade · Infinity Water Edge & Lawn"
+        },
+        {
+          "image": "assets/projects/h05.jpg",
+          "caption": "Central Pavilion · Circular Bamboo Atrium Lounge"
+        },
+        {
+          "image": "assets/projects/h06.jpg",
+          "caption": "Woodland Grove · Shaded Outdoor Dining Pavilion"
+        }
+      ]
     }
   ]
 };

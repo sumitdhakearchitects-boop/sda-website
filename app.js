@@ -659,7 +659,7 @@
     const narrList = Array.isArray(p.narrative) ? p.narrative : [p.narrative];
     const narrHtml = narrList.map((para) => `<p class="entry-narrative">${esc(para)}</p>`).join("");
     const darkSpecCellsHtml = renderSpecStamp(p.specs, true);
-    const isPortraitHero = p.heroImage.endsWith("02.jpg") || p.heroImage.endsWith("03.jpg");
+    const isPortraitHero = p.cardLayout === "portrait-diptych" || p.cardLayout === "portrait-diptych-flip";
 
     let heroStageHtml = "";
     if (isPortraitHero) {
@@ -713,7 +713,24 @@
             </div>
             ${p.detailCaption ? `<p class="case-caption">${esc(p.detailCaption)}</p>` : ""}
           </div>
-        </div>`;
+        </div>
+        ${
+          Array.isArray(p.extraPlates) && p.extraPlates.length
+            ? `<div class="case-extra-grid">
+                ${p.extraPlates
+                  .map(
+                    (ep, eIdx) => `
+                  <figure class="case-extra-item">
+                    <div class="exhibit-frame case-plate-sub">
+                      <img src="${esc(ep.image)}" alt="${esc(ep.caption || `${p.name} Plate ${eIdx + 3}`)}" loading="lazy" />
+                    </div>
+                    ${ep.caption ? `<figcaption class="case-caption">${esc(ep.caption)}</figcaption>` : ""}
+                  </figure>`
+                  )
+                  .join("")}
+              </div>`
+            : ""
+        }`;
     } else {
       dossierHtml = `
         <div class="case-essay-row">
@@ -966,7 +983,8 @@
         <a href="developments.html"><span class="mob-num tabular">03</span><span>Residential &amp; Commercial</span></a>
         <a href="bungalows.html"><span class="mob-num tabular">04</span><span>Bungalows &amp; Houses</span></a>
         <a href="interiors.html"><span class="mob-num tabular">05</span><span>Interiors</span></a>
-        <a href="${homePrefix}#studio"><span class="mob-num tabular">06</span><span>Project Inquiry</span></a>
+        <a href="hospitality.html"><span class="mob-num tabular">06</span><span>Hospitality &amp; Institutional</span></a>
+        <a href="${homePrefix}#studio"><span class="mob-num tabular">07</span><span>Project Inquiry</span></a>
       </nav>
       <div class="mob-drawer-foot">
         <a href="${esc(telHref)}">${esc(contact.phone)}</a>
