@@ -80,7 +80,7 @@
       "title": "Residential & Commercial",
       "subtitle": "High-rise residential towers, arterial office buildings, and vibrant mixed use streetscapes across Pune and Nashik.",
       "href": "developments.html",
-      "coverImage": "assets/projects/11.jpg"
+      "coverImage": "assets/projects/06.jpg"
     },
     {
       "eyebrow": "Private Residences",
@@ -110,7 +110,7 @@
       "title": "Residential & Commercial",
       "subtitle": "High-rise towers, mixed use high street podiums, and Grade A office towers across Pune and Nashik.",
       "href": "developments.html",
-      "coverImage": "assets/projects/11.jpg",
+      "coverImage": "assets/projects/06.jpg",
       "comingSoon": false
     },
     {
@@ -142,7 +142,7 @@
     {
       "image": "assets/projects/05.jpg",
       "focus": "center 42%",
-      "projectNumber": "03",
+      "projectNumber": "02",
       "title": "Aurelia Crown",
       "meta": "Gultekadi, Pune · 3,17,200 Sq.Ft. Twin Tower Residential"
     },
@@ -152,20 +152,6 @@
       "projectNumber": "01",
       "title": "Prism Nexus IT Park",
       "meta": "Kharadi, Pune · 16,49,300 Sq.Ft. Grade-A Commercial Campus"
-    },
-    {
-      "image": "assets/projects/11.jpg",
-      "focus": "center 48%",
-      "projectNumber": "02",
-      "title": "Horizon Courtyard",
-      "meta": "Wagholi, Pune · 10,06,200 Sq.Ft. Integrated High-Street"
-    },
-    {
-      "image": "assets/projects/12.jpg",
-      "focus": "center 44%",
-      "projectNumber": "05",
-      "title": "Business One",
-      "meta": "Sinhagad Road, Pune · 1,68,000 Sq.Ft. Signature Commercial Tower"
     },
     {
       "image": "assets/projects/b01.jpg",
@@ -216,30 +202,6 @@
     },
     {
       "number": "02",
-      "name": "Horizon Courtyard",
-      "category": "res-com",
-      "categoryLabel": "Residential & Commercial",
-      "typology": "Integrated Residential & High-Street",
-      "location": "Wagholi, Pune",
-      "scaleHighlight": "10,06,200 Sq.Ft.",
-      "cardLayout": "wide-feature",
-      "isSample": false,
-      "specs": [
-        { "label": "Plot Location", "value": "Wagholi, Pune" },
-        { "label": "Plot Area", "value": "1,55,700 Sq.Ft." },
-        { "label": "Adjacent Road", "value": "30m Wide Road" },
-        { "label": "Project Saleable", "value": "10,06,200 Sq.Ft." }
-      ],
-      "narrative": [
-        "Envisioned on a 1,55,700 Sq.Ft. parcel fronting a 30m road in Wagholi, Pune, Horizon Courtyard spans 10,06,200 Sq.Ft. of integrated residential and high street retail space. Three articulated warm bronze residential wings step across the site to form a cohesive skyline while allowing light and air into internal courtyards.",
-        "At street level, a sweeping cantilevered bronze retail canopy unifies the high-street colonnade and creates shaded pedestrian movement along the entire frontage. The podium plinth cleanly separates retail footfall from residential entry courts."
-      ],
-      "detailCaption": "Street level perspective highlighting the cantilevered bronze retail canopy, active colonnade, and three tower skyline.",
-      "heroImage": "assets/projects/11.jpg",
-      "secondaryImage": "assets/projects/10.jpg"
-    },
-    {
-      "number": "03",
       "name": "Aurelia Crown",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -263,7 +225,7 @@
       "secondaryImage": "assets/projects/04.jpg"
     },
     {
-      "number": "04",
+      "number": "03",
       "name": "Skyline Crest",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -287,31 +249,7 @@
       "secondaryImage": "assets/projects/02a.jpg"
     },
     {
-      "number": "05",
-      "name": "Business One",
-      "category": "res-com",
-      "categoryLabel": "Residential & Commercial",
-      "typology": "Signature Commercial Tower",
-      "location": "Sinhagad Road, Pune",
-      "scaleHighlight": "1,68,000 Sq.Ft.",
-      "cardLayout": "split-right",
-      "isSample": false,
-      "specs": [
-        { "label": "Plot Location", "value": "Sinhagad Road, Pune" },
-        { "label": "Plot Area", "value": "12,200 Sq.Ft." },
-        { "label": "Adjacent Road", "value": "45m Wide Road" },
-        { "label": "Project Saleable", "value": "1,68,000 Sq.Ft." }
-      ],
-      "narrative": [
-        "Designed for a compact 12,200 Sq.Ft. plot fronting the 45m Sinhagad Road corridor in Pune, Business One delivers 1,68,000 Sq.Ft. of commercial tower volume. A sweeping curved dark curtain glass facade maximizes street visibility from every approach angle on the arterial road.",
-        "Backlit bronze vertical louvers wrap the curved edge to regulate glare while turning the building into a glowing evening landmark. Efficient core placement keeps commercial floor plates open and flexible for corporate tenants and clinics."
-      ],
-      "detailCaption": null,
-      "heroImage": "assets/projects/12.jpg",
-      "secondaryImage": null
-    },
-    {
-      "number": "06",
+      "number": "04",
       "name": "Meridian Enclave",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -335,7 +273,7 @@
       "secondaryImage": null
     },
     {
-      "number": "07",
+      "number": "05",
       "name": "Kiran Sora",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -359,7 +297,7 @@
       "secondaryImage": "assets/projects/08.jpg"
     },
     {
-      "number": "08",
+      "number": "06",
       "name": "Kiran Skyra",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -383,7 +321,7 @@
       "secondaryImage": "assets/projects/03a.jpg"
     },
     {
-      "number": "09",
+      "number": "07",
       "name": "Namo Ville",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",
@@ -407,7 +345,7 @@
       "secondaryImage": null
     },
     {
-      "number": "10",
+      "number": "08",
       "name": "Pushkaraj Apartment",
       "category": "res-com",
       "categoryLabel": "Residential & Commercial",

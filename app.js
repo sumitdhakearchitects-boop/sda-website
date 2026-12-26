@@ -255,7 +255,7 @@
   // Shared Lookbook Helpers
   function firstSentence(narr) {
     const raw = Array.isArray(narr) ? narr[0] || "" : narr || "";
-    const match = raw.match(/^.*?[.!?](?:\s|$)/);
+    const match = raw.match(/^(?:Sq\.Ft\.|Sq\.Mt\.|Ar\.|Dr\.|[^.!?]|\.(?!\s|$))+[.!?](?=\s|$)/);
     return match ? match[0].trim() : raw;
   }
 
